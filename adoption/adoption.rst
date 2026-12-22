@@ -110,18 +110,6 @@ of near real time data from O2A raw data staging areas via data
 quality control services etc to their final destination, the PANGAEA
 data archive.\ [#koppe2015]_
 
-ICOS
-----
-
-The Integrated Carbon Observation System (ICOS) is a pan-european
-research infrastructure for quantifying and understanding the
-greenhouse gas balance of the European continent.  It conducts many
-continuous in-situ measurements like gas concentrations, wind speed
-and direction, humidity, temperature, etc.  To deliver high quality
-measurement data, ICOS considers the adoption of a persistent
-identifier for instruments a must for documenting data provenance and
-tracking calibration history.
-
 B2INST
 ------
 
